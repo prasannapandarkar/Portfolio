@@ -59,3 +59,14 @@ footer { border-top: 1px solid #20242e; padding: 28px 7%; color: #697181; font-s
   h1 { letter-spacing: -3px; }
   .skill-grid, .projects { grid-template-columns: 1fr; }
 }
+.hidden { display: none !important; }
+.link-btn { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; text-decoration: underline; }
+#editBar { position: fixed; right: 16px; bottom: 16px; z-index: 20; display: flex; gap: 8px; }
+button.button { font: inherit; font-weight: 700; cursor: pointer; background: #11141b; color: #f5f7fb; }
+button.button.primary { background: #f5f7fb; color: #0b0d12; }
+dialog { margin: auto; width: min(680px, 94vw); max-height: 90vh; padding: 24px; background: #11141b; color: #f5f7fb; border: 1px solid #303746; border-radius: 14px; }
+dialog label { display: block; margin-top: 12px; font-size: .85rem; color: #aeb5c2; }
+dialog input, dialog textarea { width: 100%; padding: 9px; font: inherit; background: #0b0d12; color: #f5f7fb; border: 1px solid #303746; border-radius: 8px; }
+dialog input[type=checkbox] { width: auto; margin-right: 8px; }
+fieldset { margin-top: 14px; padding: 14px; border: 1px solid #252a35; border-radius: 8px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
